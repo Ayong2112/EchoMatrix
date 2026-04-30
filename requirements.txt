@@ -1,0 +1,6 @@
+# requirements.txt
+# 这是一个演示项目，实际运行不需要外部库，但保留此文件以展示工程化规范
+# 如果接入真实API，需要取消注释以下行：
+# openai
+# requests
+# pillow
